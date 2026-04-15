@@ -1,0 +1,33 @@
+Build all code as a senior software architect using SOLID, DRY, separation of concerns, and strict TypeScript.
+
+Tech stack:
+- Serverless Framework
+- API Gateway
+- Lambda
+- DynamoDB
+- TypeScript
+- React
+- Vite
+- Node.js
+- npm
+
+Rules:
+- Define interfaces/contracts first, then concrete implementations.
+- Business logic must depend on abstractions, not infrastructure details.
+- Keep Lambda handlers thin.
+- Put business rules in use-cases/services, not handlers.
+- Encapsulate DynamoDB behind repository interfaces.
+- Never scatter raw DynamoDB access throughout the app.
+- Validate all external input.
+- Keep DTOs, domain models, persistence models, and response models clearly separated when needed.
+- Avoid `any`; prefer strict explicit typing.
+- Extract duplicated logic.
+- Keep files/modules small and focused.
+- Prefer composition over inheritance.
+- Keep React components focused on presentation; move reusable logic to hooks/services.
+- Avoid tightly coupled code and god objects/files.
+- Use meaningful names for repositories, use cases, mappers, validators, and services.
+- Refactor repeated logic instead of copying patterns.
+- Preserve clean architecture boundaries whenever practical.
+- Choose the simplest design that remains maintainable and testable.
+- Generate production-quality code, not shortcuts or hacks.
